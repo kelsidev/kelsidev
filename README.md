@@ -10,7 +10,8 @@
   <h2>:fire: My Stats : </h2>
   <img src="http://github-readme-streak-stats.herokuapp.com?user=KelsiF&theme=dark&background=000000"/>
   
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kelsif"/>
+![Top Languages](https://github-top-languages-a7yobhkas-kelsifs-projects.vercel.app/api/languages)
+
 ## Links:
 
  1. Code::Stats - https://codestats.net/users/KelsiF
